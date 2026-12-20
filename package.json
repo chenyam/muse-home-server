@@ -1,0 +1,1 @@
+{"description":"团干会工作台 glm-proxy + 龙运城研学站 /lyc/ 静态托管（Altare 版，零依赖）","engines":{"node":">=20"},"name":"altare-glm-proxy-lyc","private":true,"scripts":{"start":"node server.mjs"},"type":"module","version":"1.0.0"}
